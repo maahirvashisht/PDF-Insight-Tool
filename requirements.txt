@@ -1,4 +1,5 @@
 Flask
+Flask-WTF
 gunicorn
 PyPDF2
 pandas
